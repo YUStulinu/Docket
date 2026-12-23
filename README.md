@@ -335,3 +335,7 @@ scripts/              fetch-deps.sh, build-deps.sh, setup-model.sh, setup-llama.
 ## License
 
 MIT
+
+---
+
+[Commit history](https://github.com/YUStulinu/Docket/commits/main/) · [Contributors](https://github.com/YUStulinu/Docket/graphs/contributors)
